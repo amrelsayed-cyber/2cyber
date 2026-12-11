@@ -2,25 +2,26 @@
   "Data Structures": {
     "Lectures": {
       "Dr Laila Abdelfattah": [
-        "materials/Data_Structures/Lectures/Dr_Laila_Abdelfattah/02_lecture_2_linked_list.pdf",
-        "materials/Data_Structures/Lectures/Dr_Laila_Abdelfattah/05_Lecture_5_Dynamic_Array_(Vector).pdf",
         "materials/Data_Structures/Lectures/Dr_Laila_Abdelfattah/04_Lecture_4_Stacks.pdf",
-        "materials/Data_Structures/Lectures/Dr_Laila_Abdelfattah/03_Lecture_3_Recursion.pdf",
-        "materials/Data_Structures/Lectures/Dr_Laila_Abdelfattah/01_Lecture_1.pdf"
+        "materials/Data_Structures/Lectures/Dr_Laila_Abdelfattah/01_Lecture_1.pdf",
+        "materials/Data_Structures/Lectures/Dr_Laila_Abdelfattah/05_Lecture_5_Dynamic_Array_(Vector).pdf",
+        "materials/Data_Structures/Lectures/Dr_Laila_Abdelfattah/02_lecture_2_linked_list.pdf",
+        "materials/Data_Structures/Lectures/Dr_Laila_Abdelfattah/03_Lecture_3_Recursion.pdf"
       ],
       "Dr Mahmoud Elnamoly": [
-        "materials/Data_Structures/Lectures/Dr_Mahmoud_Elnamoly/02_Lecture_2_Static_Array.pdf",
+        "materials/Data_Structures/Lectures/Dr_Mahmoud_Elnamoly/07_Lecture_7_Tree_&_BST.pdf",
         "materials/Data_Structures/Lectures/Dr_Mahmoud_Elnamoly/03_Lecture_3_Dynamic_Array_(Vector).pdf",
+        "materials/Data_Structures/Lectures/Dr_Mahmoud_Elnamoly/05_Lecture_5_Stack.pdf",
+        "materials/Data_Structures/Lectures/Dr_Mahmoud_Elnamoly/02_Lecture_2_Static_Array.pdf",
         "materials/Data_Structures/Lectures/Dr_Mahmoud_Elnamoly/04_Lecture_4_Linked_List.pdf",
         "materials/Data_Structures/Lectures/Dr_Mahmoud_Elnamoly/06_Lecture_6_Queue.pdf",
-        "materials/Data_Structures/Lectures/Dr_Mahmoud_Elnamoly/01_Lecture_1_Intro.pdf",
-        "materials/Data_Structures/Lectures/Dr_Mahmoud_Elnamoly/05_Lecture_5_Stack.pdf"
+        "materials/Data_Structures/Lectures/Dr_Mahmoud_Elnamoly/01_Lecture_1_Intro.pdf"
       ]
     },
     "Sections": {
       "Eng Amr Abdelaal": [
-        "materials/Data_Structures/Sections/Eng_Amr_Abdelaal/03_Section_3_Recursive_Functions.docx",
         "materials/Data_Structures/Sections/Eng_Amr_Abdelaal/02_Section_2_Linked_List.docx",
+        "materials/Data_Structures/Sections/Eng_Amr_Abdelaal/03_Section_3_Recursive_Functions.docx",
         "materials/Data_Structures/Sections/Eng_Amr_Abdelaal/01_Section_1_Arrays_Template.docx"
       ],
       "Eng Fatima Mahmoud": [
@@ -39,10 +40,10 @@
         "materials/Databases/Lectures/Dr_Ahmed_Samy/3_lec 6.pptx"
       ],
       "Dr Mohamed Maher": [
-        "materials/Databases/Lectures/Dr_Mohamed_Maher/02_lec_4,5.pdf",
         "materials/Databases/Lectures/Dr_Mohamed_Maher/03_lec_6.pdf",
-        "materials/Databases/Lectures/Dr_Mohamed_Maher/04_Chapter2.pdf",
-        "materials/Databases/Lectures/Dr_Mohamed_Maher/01_Databases and Database Users.pdf"
+        "materials/Databases/Lectures/Dr_Mohamed_Maher/01_Databases and Database Users.pdf",
+        "materials/Databases/Lectures/Dr_Mohamed_Maher/02_lec_4,5.pdf",
+        "materials/Databases/Lectures/Dr_Mohamed_Maher/04_Chapter2.pdf"
       ]
     },
     "Sections": {
@@ -58,23 +59,23 @@
       ]
     },
     "Exams": [
-      "materials/Databases/Exams/Mid 2023 Solution - DB.pdf",
-      "materials/Databases/Exams/Mid 2024 الأهلية - Database.pdf",
       "materials/Databases/Exams/Mid 2024 - DB.pdf",
-      "materials/Databases/Exams/Mid 2025.pdf"
+      "materials/Databases/Exams/Mid 2023 Solution - DB.pdf",
+      "materials/Databases/Exams/Mid 2025.pdf",
+      "materials/Databases/Exams/Mid 2024 الأهلية - Database.pdf"
     ]
   },
   "Logic Design": {
     "Lectures": {
       "Dr Ahmed Dawood": [
-        "materials/Logic_Design/Lectures/Dr_Ahmed_Dawood/03_Chapter_3.pdf",
+        "materials/Logic_Design/Lectures/Dr_Ahmed_Dawood/02_Chapter_2.pdf",
         "materials/Logic_Design/Lectures/Dr_Ahmed_Dawood/01_Chapter_1.pdf",
-        "materials/Logic_Design/Lectures/Dr_Ahmed_Dawood/02_Chapter_2.pdf"
+        "materials/Logic_Design/Lectures/Dr_Ahmed_Dawood/03_Chapter_3.pdf"
       ],
       "Dr Asmaa Mohamed": [
-        "materials/Logic_Design/Lectures/Dr_Asmaa_Mohamed/03_Chapter_3.pdf",
+        "materials/Logic_Design/Lectures/Dr_Asmaa_Mohamed/02_Chapter_2.pdf",
         "materials/Logic_Design/Lectures/Dr_Asmaa_Mohamed/01_Chapter_1.pdf",
-        "materials/Logic_Design/Lectures/Dr_Asmaa_Mohamed/02_Chapter_2.pdf"
+        "materials/Logic_Design/Lectures/Dr_Asmaa_Mohamed/03_Chapter_3.pdf"
       ]
     },
     "Sections": {
@@ -89,16 +90,16 @@
   "Networks": {
     "Lectures": {
       "Dr Ehab Roshdy": [
-        "materials/Networks/Lectures/Dr_Ehab_Roshdy/03_Lecture_3_Network_2027.pdf",
         "materials/Networks/Lectures/Dr_Ehab_Roshdy/02_Lecture_2_Network_2027.pdf",
         "materials/Networks/Lectures/Dr_Ehab_Roshdy/01_Lecture_1_Network_2027.pdf",
-        "materials/Networks/Lectures/Dr_Ehab_Roshdy/04_Lecture_4 _Network_2.pdf"
+        "materials/Networks/Lectures/Dr_Ehab_Roshdy/04_Lecture_4 _Network_2.pdf",
+        "materials/Networks/Lectures/Dr_Ehab_Roshdy/03_Lecture_3_Network_2027.pdf"
       ],
       "Dr Walaa Elhady": [
-        "materials/Networks/Lectures/Dr_Walaa_Elhady/03_Lecture_3_Network_2027.pdf",
         "materials/Networks/Lectures/Dr_Walaa_Elhady/02_Lecture_2_Network_2027.pdf",
         "materials/Networks/Lectures/Dr_Walaa_Elhady/01_Lecture_1_Network_2027.pdf",
-        "materials/Networks/Lectures/Dr_Walaa_Elhady/04_Lecture_4 _Network_2.pdf"
+        "materials/Networks/Lectures/Dr_Walaa_Elhady/04_Lecture_4 _Network_2.pdf",
+        "materials/Networks/Lectures/Dr_Walaa_Elhady/03_Lecture_3_Network_2027.pdf"
       ]
     },
     "Sections": {
@@ -114,19 +115,19 @@
   "Operating Systems": {
     "Lectures": {
       "Dr Marwa Abdelilah": [
-        "materials/Operating_Systems/Lectures/Dr_Marwa_Abdelilah/02_ch2.ppt",
         "materials/Operating_Systems/Lectures/Dr_Marwa_Abdelilah/03_chapter _3_processes.ppt",
+        "materials/Operating_Systems/Lectures/Dr_Marwa_Abdelilah/02_ch2.ppt",
         "materials/Operating_Systems/Lectures/Dr_Marwa_Abdelilah/01_chapter-1-os.pptx"
       ]
     },
     "Sections": {
       "Eng Rawan Tarek": [
-        "materials/Operating_Systems/Sections/Eng_Rawan_Tarek/06_lab_6.pdf",
-        "materials/Operating_Systems/Sections/Eng_Rawan_Tarek/01_lab_1.txt",
-        "materials/Operating_Systems/Sections/Eng_Rawan_Tarek/02_lab_2.txt",
+        "materials/Operating_Systems/Sections/Eng_Rawan_Tarek/03_lab_3.txt",
         "materials/Operating_Systems/Sections/Eng_Rawan_Tarek/04_lab_4.txt",
+        "materials/Operating_Systems/Sections/Eng_Rawan_Tarek/01_lab_1.txt",
         "materials/Operating_Systems/Sections/Eng_Rawan_Tarek/05_lab_5.txt",
-        "materials/Operating_Systems/Sections/Eng_Rawan_Tarek/03_lab_3.txt"
+        "materials/Operating_Systems/Sections/Eng_Rawan_Tarek/02_lab_2.txt",
+        "materials/Operating_Systems/Sections/Eng_Rawan_Tarek/06_lab_6.pdf"
       ],
       "Eng Shady Ashraf": [],
       "Eng Shorouk Osama": []
@@ -148,14 +149,14 @@
     },
     "Sections": {
       "Eng Mohamed Gamal": [
+        "materials/Operations_Research/Sections/Eng_Mohamed_Gamal/01_Section_1_OR.pdf",
         "materials/Operations_Research/Sections/Eng_Mohamed_Gamal/03_1_Explanation-of-Simplex-Method(min) - Copy.pdf",
-        "materials/Operations_Research/Sections/Eng_Mohamed_Gamal/03_2_Explanation-of-Simplex-Method.pdf",
-        "materials/Operations_Research/Sections/Eng_Mohamed_Gamal/01_Section_1_OR.pdf"
+        "materials/Operations_Research/Sections/Eng_Mohamed_Gamal/03_2_Explanation-of-Simplex-Method.pdf"
       ]
     },
     "Exams": [
-      "materials/Operations_Research/Exams/Mid 2021 Solutions - OR.PDF",
-      "materials/Operations_Research/Exams/Mid 2022 Solutions - OR.pdf"
+      "materials/Operations_Research/Exams/Mid 2022 Solutions - OR.pdf",
+      "materials/Operations_Research/Exams/Mid 2021 Solutions - OR.PDF"
     ]
   }
 }
